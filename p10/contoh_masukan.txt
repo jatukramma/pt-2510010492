@@ -1,0 +1,125 @@
+6
+siti AMINAH
+2024010101
+100
+85.5
+78
+80
+
+BUDI SANTOSO
+2024010102
+80
+70
+65
+60
+r2d2
+rina wati
+2024010103
+60
+50
+40
+55
+dewi lestari
+2024010104
+90
+abc
+90
+90
+90
+eko PRASETYO
+2024010105
+75
+72
+120
+70
+68
+fajar nugroho
+2024010106
+30
+20
+35
+25
+
+
+=== SiNilai v0.8 ===
+Jumlah mahasiswa (1 sampai 50): 6
+
+--- Mahasiswa ke-1 dari 6 ---
+Nama      : siti AMINAH
+NPM       : 2024010101
+Kehadiran : 100
+Mingguan  : 85.5
+UTS       : 78
+UAS       : 80
+  Siti Aminah           83.97  A  Lulus
+
+--- Mahasiswa ke-2 dari 6 ---
+Nama      : BUDI SANTOSO
+NPM       : 2024010102
+Kehadiran : 80
+Mingguan  : 70
+UTS       : 65
+UAS       : 60
+  Budi Santoso          67.75  C+ Lulus
+
+--- Mahasiswa ke-3 dari 6 ---
+Nama      : r2d2 
+Nama tidak boleh mengandung angka.
+Nama      : rina lestari
+NPM       : 2024010103
+Kehadiran : 60
+Mingguan  : 50
+UTS       : 40
+UAS       : 55
+  Rina Lestari          49.50  D  Belum lulus
+
+--- Mahasiswa ke-4 dari 6 ---
+Nama      : dewi lestari
+NPM       : 2024010104
+Kehadiran : 90
+Mingguan  : abc
+Harus angka 0 sampai 100. Mingguan  : 90
+UTS       : 90
+UAS       : 90
+  Dewi Lestari          90.00  A  Lulus
+
+--- Mahasiswa ke-5 dari 6 ---
+Nama      : eko PRASETYO
+NPM       : 2024010105
+Kehadiran : 75
+Mingguan  : 72
+UTS       : 120
+Harus angka 0 sampai 100. UTS       : 70
+UAS       : 68
+  Eko Prasetyo          71.00  B  Lulus
+
+--- Mahasiswa ke-6 dari 6 ---
+Nama      : fajar nugroho
+NPM       : 20024010106
+Kehadiran : 30
+Mingguan  : 20
+UTS       : 35
+UAS       : 25
+  Fajar Nugroho         25.75  E  Belum lulus
+
+=== Peringkat Kelas ===
+ 1.2024010104Dewi Lestari          90.00 A
+ 2.2024010101Siti Aminah           83.97 A
+ 3.2024010105Eko Prasetyo          71.00 B
+ 4.2024010102Budi Santoso          67.75 C+
+ 5.2024010103Rina Lestari          49.50 D
+ 6.20024010106Fajar Nugroho         25.75 E
+
+=== Laporan Kelas ===
+Jumlah mahasiswa : 6
+Lulus            : 4
+Belum lulus      : 2
+Rata-rata kelas  : 64.66
+Tertinggi        : Dewi Lestari (90.00)
+
+Sebaran huruf mutu:
+A | ## 2
+B | # 1
+C | # 1
+D | # 1
+E | # 1
