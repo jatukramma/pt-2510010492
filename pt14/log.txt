@@ -1,0 +1,8 @@
+halo dari sesi pertama
+sesi kedua
+sesi dua
+sesi dua
+sesi dua
+sesi 2
+./baca_berkas
+cd "/Users/jatukrama/program/pt-2510010492/pt14/" && g++ tulis_berkas.cpp -o tulis_berkas && "/Users/jatukrama/program/pt-2510010492/pt14/"tulis_berkas
