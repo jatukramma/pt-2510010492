@@ -417,39 +417,37 @@ void hitungSebaran(const Mahasiswa daftar[], int jumlah, int &a, int &b, int &c,
 // Mengembalikan banyaknya kotak terisi; 0 kalau berkas belum ada.
 int muatDaftar(Mahasiswa daftar[], string nama_berkas)
 {
-    ifstream berkas(nama_berkas);
-    if (!berkas.is_open())
+    // TODO 1: buka ifstream; kalau gagal kembalikan 0; baca sampai habis (jaga MAKS):
+    // npm, nilai_akhir, huruf dengan >>, buang satu spasi, sisa baris = nama; kembalikan jumlah
+    ifstream masukan(nama_berkas);
+    if (!masukan)
     {
         return 0;
     }
     int jumlah = 0;
-    while (jumlah < MAKS && berkas >> daftar[jumlah].npm)
+    while (jumlah < MAKS && masukan >> daftar[jumlah].npm >> daftar[jumlah].nilai_akhir >> daftar[jumlah].huruf)
     {
-        berkas >> daftar[jumlah].nilai_akhir >> daftar[jumlah].huruf;
-        berkas.ignore(1000, ' ');
-        getline(berkas, daftar[jumlah].nama);
+        masukan.ignore();
+        getline(masukan, daftar[jumlah].nama);
         jumlah++;
     }
-    berkas.close();
-    // TODO 1: buka ifstream; kalau gagal kembalikan 0; baca sampai habis (jaga MAKS):
-    // npm, nilai_akhir, huruf dengan >>, buang satu spasi, sisa baris = nama; kembalikan jumlah
     return jumlah;
 }
 
 // Menyimpan seluruh daftar, menimpa isi lama. Nama paling akhir karena boleh berspasi.
 bool simpanDaftar(const Mahasiswa daftar[], int jumlah, string nama_berkas)
 {
-    ofstream berkas(nama_berkas);
-    if (!berkas.is_open())
+    // TODO 2: buka ofstream; kalau gagal kembalikan false; tulis satu baris per mahasiswa
+    // dengan urutan npm nilai_akhir huruf nama; tutup; kembalikan true
+    ofstream keluaran(nama_berkas);
+    if (!keluaran)
     {
         return false;
     }
     for (int i = 0; i < jumlah; i++)
     {
-        berkas << daftar[i].npm << ' ' << daftar[i].nilai_akhir << ' ' << daftar[i].huruf << ' ' << daftar[i].nama << "\n";
+        keluaran << daftar[i].npm << " " << daftar[i].nilai_akhir << " " << daftar[i].huruf << " " << daftar[i].nama << "\n";
     }
-    berkas.close();
-    // TODO 2: buka ofstream; kalau gagal kembalikan false; tulis satu baris per mahasiswa
-    // dengan urutan npm nilai_akhir huruf nama; tutup; kembalikan true
+    keluaran.close();
     return true;
 }

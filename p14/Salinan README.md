@@ -49,4 +49,4 @@ Lihat Modul Pertemuan 14 bagian E.
 
 ## Deklarasi AI
 
-mengunakan AI sebagi pembimbing, menjalskan yang lebih detai, dan lain sebagai nya
+mengunakan AI untuk memperbaiki sintak yang berantakan, mencek seluruh kode program karena ada beberapa bagian yang salah dan eror, dan membantu memahami bagian yang kurang saya pahami
