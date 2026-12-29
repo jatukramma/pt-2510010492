@@ -104,55 +104,50 @@ int bacaJumlah()
 string bacaNama()
 {
     string nama;
-    bool sah = false;
     do
     {
-        cout << "Nama      : ";
+        cout << "Nama :";
         getline(cin, nama);
-        int panjang = nama.length();
+        bool nama_valid = true;
         bool ada_huruf = false;
-        bool ada_angka = false;
-        for (int k = 0; k < panjang; k++)
+        for (size_t k = 0; k < nama.length(); k++)
         {
-            if (nama[k] != ' ')
+            unsigned char karakter = nama[k];
+            if (isalpha(karakter))
             {
                 ada_huruf = true;
             }
-            if (isdigit(nama[k]))
+            else if (!isspace(karakter))
             {
-                ada_angka = true;
+                nama_valid = false;
             }
         }
-        if (!ada_huruf)
+        if (!nama_valid || !ada_huruf)
         {
-            cout << "Nama tidak boleh kosong.\n";
-        }
-        else if (ada_angka)
-        {
-            cout << "Nama tidak boleh mengandung angka.\n";
+            cout << "Nama tidak valid, Masukkan nama tampa angka atau simbol.\n";
         }
         else
         {
-            sah = true;
+            break;
         }
-    } while (!sah);
+    } while (true);
 
-    int panjang = nama.length();
     bool awal_kata = true;
-    for (int k = 0; k < panjang; k++)
+    for (size_t k = 0; k < nama.length(); k++)
     {
-        if (nama[k] == ' ')
+        unsigned char karakter = nama[k];
+        if (isspace(karakter))
         {
             awal_kata = true;
         }
         else if (awal_kata)
         {
-            nama[k] = toupper(nama[k]);
+            nama[k] = toupper(karakter);
             awal_kata = false;
         }
         else
         {
-            nama[k] = tolower(nama[k]);
+            nama[k] = tolower(karakter);
         }
     }
     return nama;
@@ -371,8 +366,8 @@ void cetakPeringkat(const string nama[], const string npm[], const double nilai_
     cout << "\n=== Peringkat Kelas ===\n";
     for (int i = 0; i < jumlah; i++)
     {
-        cout << right << setw(2) << i + 1 << "."
-             << npm[i] << ""
+        cout << right << setw(2) << i + 1 << ". "
+             << npm[i] << " "
              << left << setw(20) << nama[i]
              << right << setw(7) << nilai_akhir[i]
              << " " << huruf[i] << "\n";
