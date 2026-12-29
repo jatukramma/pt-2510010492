@@ -39,7 +39,7 @@ Folder `p09` di repository `pt-NPM` berisi `sinilai_v07.cpp`. Lihat Modul Pertem
 
 ## Deklarasi AI
 
-Tuliskan AI yang digunakan, prompt, dan umpan balik AI
+mengunakan AI untuk memperbaiki sintak yang berantakan, mencek seluruh kode program karena ada beberapa bagian yang salah dan eror, dan membantu memahami bagian yang kurang saya pahami
 
 ## 1
 

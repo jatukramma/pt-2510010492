@@ -104,40 +104,50 @@ int bacaJumlah()
 string bacaNama()
 {
     string nama;
-    int panjang = 0;
-    bool sah = false;
     do
     {
-        cout << "Nama      : ";
+        cout << "Nama :";
         getline(cin, nama);
-
-        panjang = nama.length();
-        sah = true;
-
-        for (int j = 0; j < panjang; j++)
+        bool nama_valid = true;
+        bool ada_huruf = false;
+        for (size_t k = 0; k < nama.length(); k++)
         {
-            if (isdigit(static_cast<unsigned char>(nama[j])))
+            unsigned char karakter = nama[k];
+            if (isalpha(karakter))
             {
-                sah = false;
-                cout << "Nama tidak boleh mengandung angka.\n";
-                break;
+                ada_huruf = true;
+            }
+            else if (!isspace(karakter))
+            {
+                nama_valid = false;
             }
         }
-        if (panjang == 0 || nama.find_first_not_of(' ') == string::npos)
+        if (!nama_valid || !ada_huruf)
         {
-            sah = false;
-            cout << "Nama tidak boleh kosong atau hanya spasi.\n";
-        }
-    } while (panjang == 0 || nama.find_first_not_of(' ') == string::npos || !sah);
-    for (int j = 0; j < panjang; j++)
-    {
-        if (j == 0 || nama[j - 1] == ' ')
-        {
-            nama[j] = toupper(static_cast<unsigned char>(nama[j]));
+            cout << "Nama tidak valid, Masukkan nama tampa angka atau simbol.\n";
         }
         else
         {
-            nama[j] = tolower(static_cast<unsigned char>(nama[j]));
+            break;
+        }
+    } while (true);
+
+    bool awal_kata = true;
+    for (size_t k = 0; k < nama.length(); k++)
+    {
+        unsigned char karakter = nama[k];
+        if (isspace(karakter))
+        {
+            awal_kata = true;
+        }
+        else if (awal_kata)
+        {
+            nama[k] = toupper(karakter);
+            awal_kata = false;
+        }
+        else
+        {
+            nama[k] = tolower(karakter);
         }
     }
     return nama;
@@ -169,12 +179,12 @@ double bacaKomponen(string label)
 void bacaData(string &nama, string &npm, double &kehadiran, double &mingguan, double &uts, double &uas)
 {
     nama = bacaNama();
-    cout << "NPM    :";
+    cout << "NPM       : ";
     getline(cin, npm);
-    kehadiran = bacaKomponen("Kehadiran     ");
-    mingguan = bacaKomponen("Mingguan       ");
-    uts = bacaKomponen("UTS     ");
-    uas = bacaKomponen("UAS     ");
+    kehadiran = bacaKomponen("Kehadiran ");
+    mingguan = bacaKomponen("Mingguan  ");
+    uts = bacaKomponen("UTS       ");
+    uas = bacaKomponen("UAS       ");
     cin.ignore(1000, '\n');
 }
 
@@ -211,10 +221,7 @@ string hurufMutu(double nilai_akhir)
     {
         return "D";
     }
-    else
-    {
-        return "E";
-    }
+    return "E";
 }
 
 void cetakBaris(string nama, double nilai_akhir, string huruf, bool lulus)
