@@ -157,11 +157,10 @@ int main()
     cout << "Belum lulus      : " << jumlah_mahasiswa - jumlah_lulus << "\n";
     cout << "Rata-rata kelas  : " << total_nilai / jumlah_mahasiswa << "\n";
     // TODO 7: cetak "Tertinggi        : " diikuti nama_tertinggi dan nilai_tertinggi dalam kurung.
-    cout << "Tertinggi : " << nama_tertinggi
+    cout << "Tertinggi        : " << nama_tertinggi
          << " (" << nilai_tertinggi << ")\n";
     cout << "\n Sebaran huruf mutu:\n";
 
-    cout << "\nSebaran huruf mutu:\n";
     for (char huruf = 'A'; huruf <= 'E'; huruf++)
     {
         int banyak = 0;
