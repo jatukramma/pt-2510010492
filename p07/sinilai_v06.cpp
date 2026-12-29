@@ -28,7 +28,7 @@ int main()
     {
         cin.clear();
         cin.ignore(1000, '\n');
-        cout << "masukkan angka minimal 1:";
+        cout << "Harus bilangan bulat, paling sedikit 1. cobalagi!!!:";
         cin >> jumlah_mahasiswa;
     }
     cin.ignore(1000, '\n'); // buang Enter yang tersisa setelah angka, supaya getline nama tidak memungutnya
@@ -132,7 +132,6 @@ int main()
             cin.clear();
             cin.ignore(1000, '\n');
             cout << "Harus angka 0 sampai 100.\n";
-            cout << "Mingguan :";
             cin >> mingguan;
         }
         cout << "UTS       : ";
@@ -142,7 +141,6 @@ int main()
             cin.clear();
             cin.ignore(1000, '\n');
             cout << "Harus angka 0 sampai 100.\n";
-            cout << "UTS :";
             cin >> uts;
         }
         cout << "UAS       : ";
@@ -152,7 +150,6 @@ int main()
             cin.clear();
             cin.ignore(1000, '\n');
             cout << "Harus angka 0 sampai 100.\n";
-            cout << "UAS :";
             cin >> uas;
         }
 
