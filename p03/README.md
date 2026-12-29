@@ -33,4 +33,4 @@ Folder `p03` di repository `pt-NPM` berisi `sinilai_v02.cpp` dan `README.md`. Li
 
 ## Deklarasi AI
 
-tidak mengunakan AI, karena sdh ada shortcut atau menggunakan Copilot
+tidak mengunakan AI, karena sudah ada shortcut atau menggunakan Copilot

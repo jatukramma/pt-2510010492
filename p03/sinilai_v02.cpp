@@ -6,7 +6,8 @@
 
 using namespace std;
 
-int main() {
+int main()
+{
     // TODO 1: deklarasikan empat konstanta bobot dari konstanta.cpp Pertemuan 2
     //         (BOBOT_KEHADIRAN, BOBOT_MINGGUAN, BOBOT_UTS, BOBOT_UAS).
     const double BOBOT_KEHADIRAN = 0.10;
@@ -40,7 +41,7 @@ int main() {
     // TODO 3: hitung juga rata-rata sederhana keempat komponen (tanpa bobot), simpan ke rerata_polos.
     //         Hati-hati: pembaginya jangan bilangan bulat.
     double rerata_polos = (kehadiran + mingguan + uts + uas) / 4.0;
-    double selisih =nilai_akhir - rerata_polos;
+    double selisih = nilai_akhir - rerata_polos;
 
     cout << "\n--- Kartu Nilai Mahasiswa ---\n";
     cout << "Nama        : " << nama << "\n";
